@@ -21,9 +21,9 @@ Each vertical modules, incliding it's UIs shall be self contained and exportable
 
 ## Technology stack
 Application type: Desktop
-Programming language: C++
+Programming language: C++, std 23
 Make system: GNU Make with automatic dependency management, debug and release targets asnd support for bear language server integration
-GUI: GTK
+GUI: GTK 4.x
 Target platform: Linux X86_64
 
 ## Unit tests
